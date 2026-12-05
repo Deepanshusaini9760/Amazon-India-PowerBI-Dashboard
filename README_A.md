@@ -7,16 +7,19 @@ An end-to-end **Microsoft Power BI** analytics report built on **Amazon India ap
 ## Dashboard Preview
 
 ### 1. Home / Landing Page
-![Home Page](screenshots/01_home.png)
+<img width="620" height="358" alt="Screenshot 2026-12-05 172420" src="https://github.com/user-attachments/assets/fcfbe5df-9440-4be9-ae46-f920b656aaee" />
+
 
 ### 2. Executive Overview
-![Executive Overview](screenshots/02_executive_overview.png)
+<img width="620" height="355" alt="Screenshot 2026-12-05 172506" src="https://github.com/user-attachments/assets/4031aed6-ceeb-41ba-a1cd-5385790f8c94" />
 
 ### 3. Logistics & Geography
-![Logistics & Geography](screenshots/03_logistics_geography.png)
+<img width="617" height="355" alt="Screenshot 2026-12-05 172527" src="https://github.com/user-attachments/assets/62a2ae60-193d-4dbd-b85d-f2ba88e4d845" />
+
 
 ### 4. Product & Pricing
-![Product & Pricing](screenshots/04_product_pricing.png)
+<img width="621" height="358" alt="Screenshot 2026-12-05 172548" src="https://github.com/user-attachments/assets/a9bb1388-81c0-46a9-ad72-2fd776b9bf20" />
+
 
 ---
 
@@ -90,3 +93,5 @@ Amazon-India-PowerBI-Dashboard/
 - **Microsoft Power BI Desktop** (Power Query data cleaning, Locale date parsing, Star Schema modeling)
 - **DAX** (Calculated measures, time intelligence, custom sort columns)
 - **UI/UX Design** (Custom Amazon-themed Fluent Bento backgrounds, synced slicers, page navigation, Decomposition Tree)
+
+- Created by Deepanshu Saini  |  Data Analyst • Power BI & DAX
